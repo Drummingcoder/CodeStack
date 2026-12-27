@@ -9,3 +9,14 @@
 	--font-muktav:
 		var(--font-mukta), sans-serif;
 }
+
+.bg-stars {
+	background-image: 
+		radial-gradient(1.5px 1.5px at 20px 30px, #ffffff, transparent),
+		radial-gradient(1px 1px at 90px 40px, #cbd5e1, transparent),
+		radial-gradient(1.5px 1.5px at 160px 120px, #93c5fd, transparent),
+		radial-gradient(1px 1px at 230px 80px, #ffffff, transparent),
+		radial-gradient(1px 1px at 50px 180px, #e2e8f0, transparent),
+		radial-gradient(2px 2px at 190px 210px, #60a5fa, transparent);
+	background-size: 260px 260px;
+}
