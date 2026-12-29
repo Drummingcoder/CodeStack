@@ -1,0 +1,51 @@
+Might use this later, but not necessary now
+<div className="self-end flex flex-row items-start">
+    <div className="h-fit pointer-events-none flex flex-col items-start">
+        <h5 className="text-xl font-bold self-center">The T3 Stack</h5>
+        <div className="mt-2 flex flex-col">
+            {t3Items.map((item) => (
+                <div key={item.key} className="flex flex-row items-center p-4">
+                <img
+                    src={item.src}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
+                />
+                <span className="ml-4">{item.label}</span>
+                </div>
+            ))}
+        </div>
+    </div>
+    <div className="h-fit pointer-events-none flex flex-col items-left">
+        <h5 className="text-xl font-bold self-center">The Mern Stack</h5>
+        <div className="mt-2 flex flex-col">
+            {mernItems.map((item) => (
+                <div key={item.key} className="flex flex-row items-center p-4">
+                <img
+                    src={item.src}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
+                />
+                <span className="ml-4">{item.label}</span>
+                </div>
+            ))}
+        </div>
+    </div>
+    <div className="h-fit pointer-events-none flex flex-col items-left">
+        <h5 className="text-xl font-bold self-center">The Mern Stack</h5>
+        <div className="mt-2 flex flex-col">
+            {lampItems.map((item) => (
+                <div key={item.key} className="flex flex-row items-center p-4">
+                <img
+                    src={item.src}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
+                />
+                <span className="ml-4">{item.label}</span>
+                </div>
+            ))}
+        </div>
+    </div>
+</div>

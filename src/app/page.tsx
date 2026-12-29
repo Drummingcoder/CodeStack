@@ -71,61 +71,52 @@ export default async function Home() {
 				</div>
 
 				<div className="bg-stars min-h-dvh w-full flex flex-col items-center justify-between p-8 gap-12">
-					<div className="h-fit">
-						<h2 className="text-4xl font-bold text-center m-4">Overview of Web Stacks</h2>
-						<div className="self-end flex flex-row items-start">
-							<div className="h-fit pointer-events-none flex flex-col items-start">
-								<h5 className="text-xl font-bold self-center">The T3 Stack</h5>
-								<div className="mt-2 flex flex-col">
-									{t3Items.map((item) => (
-										<div key={item.key} className="flex flex-row items-center p-4">
-										<img
-											src={item.src}
-											alt=""
-											aria-hidden="true"
-											className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
-										/>
-										<span className="ml-4">{item.label}</span>
-										</div>
-									))}
-								</div>
-							</div>
-							<div className="h-fit pointer-events-none flex flex-col items-left">
-								<h5 className="text-xl font-bold self-center">The Mern Stack</h5>
-								<div className="mt-2 flex flex-col">
-									{mernItems.map((item) => (
-										<div key={item.key} className="flex flex-row items-center p-4">
-										<img
-											src={item.src}
-											alt=""
-											aria-hidden="true"
-											className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
-										/>
-										<span className="ml-4">{item.label}</span>
-										</div>
-									))}
-								</div>
-							</div>
-							<div className="h-fit pointer-events-none flex flex-col items-left">
-								<h5 className="text-xl font-bold self-center">The Mern Stack</h5>
-								<div className="mt-2 flex flex-col">
-									{lampItems.map((item) => (
-										<div key={item.key} className="flex flex-row items-center p-4">
-										<img
-											src={item.src}
-											alt=""
-											aria-hidden="true"
-											className="h-10 w-10 rounded-md bg-white p-1 md:h-12 md:w-12"
-										/>
-										<span className="ml-4">{item.label}</span>
-										</div>
-									))}
-								</div>
+					<div className="h-fit w-full flex flex-row items-start">
+						<div className="w-2/3 m-4 pr-16 flex flex-col ml-[6vw]">
+							<h2 className="text-4xl font-bold text-center m-4">Overview of Web Stacks</h2>
+							<p className="text-[clamp(1rem,3.5vmin,5rem)]">Every website runs on a tech stack: a proven mix of languages, frameworks, and databases built to handle the frontend, backend, and data together. Understanding stacks saves you from reinventing the wheel and makes it much easier to pick tools that play well together. Here, you'll get a clear overview of the major web stacks and how it fits together.</p>
+							<button className="self-center cursor-pointer rounded-lg bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-500 active:scale-95 mt-[3.5vh]">Learn more</button>
+						</div>
+						<div className="h-fit w-auto ml-auto mr-4 pointer-events-none flex flex-col items-start border border-orange-500 rounded-xl bg-black">
+							<h5 className="text-[clamp(1rem,3.5vmin,5rem)] font-bold self-center">The T3 Stack</h5>
+							<div className="mt-2 flex flex-col gap-3">
+								{t3Items.map((item) => (
+									<div key={item.key} className="flex flex-row items-center p-4">
+									<img
+										src={item.src}
+										alt=""
+										aria-hidden="true"
+										className="size-[clamp(2.5rem,8vmin,5rem)] rounded-md bg-white p-1"
+									/>
+									<span className="ml-4 text-[clamp(1rem,2vmin,5rem)]">{item.label}</span>
+									</div>
+								))}
 							</div>
 						</div>
-						<button>Learn more</button>
 					</div>
-					<h2 className="text-4xl font-bold">Overview of History</h2>
+					<div className="h-fit flex flex-row items-start">
+						<div className="h-fit pointer-events-none flex flex-col items-start border border-yellow-500 rounded-xl bg-black">
+							<h5 className="text-[clamp(1rem,3.5vmin,5rem)] font-bold self-center">History</h5>
+							<div className="mt-2 flex flex-col gap-3">
+								{t3Items.map((item) => (
+									<div key={item.key} className="flex flex-row items-center p-4">
+									<img
+										src={item.src}
+										alt=""
+										aria-hidden="true"
+										className="size-[clamp(2.5rem,8vmin,5rem)] rounded-md bg-white p-1"
+									/>
+									<span className="ml-4 text-[clamp(1rem,2vmin,5rem)]">{item.label}</span>
+									</div>
+								))}
+							</div>
+						</div>
+						<div className="w-1/2 m-4 pr-16 flex flex-col">
+							<h2 className="text-4xl font-bold">Overview of History</h2>
+							<p className="text-[clamp(1rem,3.5vmin,5rem)]">Every website runs on a tech stack: a proven mix of languages, frameworks, and databases built to handle the frontend, backend, and data together. Understanding stacks saves you from reinventing the wheel and makes it much easier to pick tools that play well together. Here, you'll get a clear overview of the major web stacks and how it fits together.</p>
+							<button className="self-center cursor-pointer rounded-lg bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-500 active:scale-95 mt-[3.5vh]">Learn more</button>
+						</div>
+					</div>
 					<h2 className="text-4xl font-bold">Overview of a Random Language</h2>
 				</div>
 			</main>
