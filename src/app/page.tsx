@@ -4,8 +4,6 @@ import Card from "~/app/_components/card";
 /* As I learn more, I'll eventually learn to use these libraries and will reactivate them
 import Link from "next/link";
 import { headers } from "next/headers";
-import { redirect } from "next/navigation";
-import { LatestPost } from "~/app/_components/post";
 import { auth } from "~/server/better-auth";
 import { getSession } from "~/server/better-auth/server";
 import { api, HydrateClient } from "~/trpc/server";
@@ -14,9 +12,9 @@ import { api, HydrateClient } from "~/trpc/server";
 const floatingLogos = [
   { name: "CSS", src: "/css.svg", className: "top-[21%] left-[12%] -rotate-12" },
   { name: "Typescript", src: "/typescript.svg", className: "top-[20%] right-[14%] rotate-12" },
-  { name: "React", src: "/react.svg", className: "bottom-[28%] left-[28%] rotate-6" },
+  { name: "React", src: "/react.svg", className: "bottom-[25%] left-[28%] rotate-6" },
   { name: "Tailwind", src: "/tailwind.svg", className: "bottom-[25%] right-[26%] -rotate-6" },
-  { name: "PostgreSQL", src: "/postgresql.svg", className: "top-[68%] left-[8%] -rotate-3" },
+  { name: "PostgreSQL", src: "/postgresql.svg", className: "top-[75%] left-[8%] -rotate-3" },
   { name: "Python", src: "/python.svg", className: "top-[75%] right-[9%] rotate-6" },
   { name: "Javascript", src: "/javascript.svg", className: "top-[75%] right-[50%] rotate-6" },
 ];
@@ -82,7 +80,7 @@ const lampItems = [
 export default async function Home() {
 	return (
 		<main className="text-white bg-linear-to-b from-[#070b1c] to-[#020129] min-h-screen">
-			<div className="bg-stars min-h-dvh w-full flex flex-col items-center justify-between p-8 gap-12">
+			<div className="bg-stars min-h-dvh w-full flex flex-col items-center justify-between p-4 gap-8">
 				<div></div>
 				<div className="flex flex-col items-center justify-center gap-9">
 					<div className="pointer-events-none absolute inset-0 hidden sm:block">

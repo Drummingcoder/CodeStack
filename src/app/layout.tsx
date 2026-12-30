@@ -1,4 +1,5 @@
 import "~/styles/globals.css";
+import Navbar from "~/app/_components/nav";
 
 import type { Metadata } from "next";
 import { Geist, Audiowide, Mukta_Vaani } from "next/font/google";
@@ -36,7 +37,10 @@ export default function RootLayout({
 	return (
 		<html className={`${mukta.variable}`} lang="en">
 			<body>
-				<TRPCReactProvider>{children}</TRPCReactProvider>
+				<TRPCReactProvider>
+					<Navbar />
+					{children}
+				</TRPCReactProvider>
 			</body>
 		</html>
 	);
